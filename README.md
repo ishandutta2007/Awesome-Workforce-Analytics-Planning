@@ -69,7 +69,7 @@ The global workforce analytics market is valued at approximately **$2.39B–$2.7
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Leading open-source HRMS covering full employee lifecycle, attendance, leaves, shifts, recruitment, and organizational hierarchy; serves as the employee data foundation for building custom workforce planning algorithms and headcount models.
@@ -162,3 +162,12 @@ Thank you for exploring this curated list! If you find it useful, please conside
 **Made for HR analysts, people-ops teams, finance partners, and developers building transparent, self-hostable workforce planning systems.**  
 
 Let's make workforce analytics and planning more open, auditable, and accessible.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Workforce-Analytics-Planning&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Workforce-Analytics-Planning_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Workforce-Analytics-Planning_growth.svg">
+  </picture>
+</a>
