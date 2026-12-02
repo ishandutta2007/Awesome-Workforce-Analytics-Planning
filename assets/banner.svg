@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="1" stroke-opacity="0.35">
+    <line x1="0" y1="75" x2="1200" y2="75"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Animated Background Analytics Bars (Right Side) -->
+  <g transform="translate(820, 60)">
+    <rect x="0" y="120" width="28" height="80" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="80;110;80" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="120;90;120" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="42" y="90" width="28" height="110" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="110;75;110" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="90;125;90" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="84" y="60" width="28" height="140" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="140;165;140" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="60;35;60" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="126" y="80" width="28" height="120" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="120;95;120" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="80;105;80" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="168" y="40" width="28" height="160" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="160;130;160" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="40;70;40" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="210" y="25" width="28" height="175" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="175;190;175" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="25;10;25" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated Trend Line & Nodes (Background) -->
+  <path d="M 60 240 Q 250 180, 450 210 T 820 140 T 1140 70" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="450" cy="210" r="5" fill="#38bdf8" opacity="0.7">
+    <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="820" cy="140" r="5" fill="#818cf8" opacity="0.7">
+    <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1140" cy="70" r="5" fill="#c084fc" opacity="0.8">
+    <animate attributeName="r" values="4;8;4" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Always on top, high contrast) -->
+  <g>
+    <rect x="48" y="68" width="730" height="164" rx="12" fill="#0f172a" fill-opacity="0.78" stroke="#334155" stroke-width="1"/>
+    <text x="76" y="132" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Workforce Analytics &amp; Planning
+    </text>
+    <text x="76" y="172" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for Strategic Workforce Planning
+    </text>
+    <rect x="76" y="196" width="180" height="4" rx="2" fill="url(#accentGrad)"/>
+  </g>
+</svg>
